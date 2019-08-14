@@ -805,3 +805,243 @@ CPIT will speed up the CPIT price and cause the CPIT to anchor $1.0 as early as 
 CPIT flows back to the stable pool, it will slow down the CPIT price.Therefore, the agreement imposes
 different prices on the two-way exchange channel of the stable pool, encouraging users to use the automatic
 trading system to reduce the CPIT flow back to the stable pool.
+# TWO IMPORTANT FUNCTIONS
+## Stable pool for two-way exchange
+When the CPIT price is between $0.5 and $0.99, the ETH exchange CPIT channel is opened.The user writes a
+redemption quantity greater than or equal to 200CPIT in the wallet. The system automatically calculates the
+required ETH quantity according to the real-time price and checks the ETH account balance. The user's ETH
+automatically transfers to the ETH account address corresponding to the stable pool, and the user's CPIT
+wallet receives To CPIT.
+When the CPIT price is between $0.5 and $0.99, open the CPIT is exchanged for the ETH channel.The user
+writes the number of CPIT exchanges in the side chain CPIT wallet. The system automatically calculates the
+required number of ETH by $0.5/CPIT. The user's CPIT automatically transfers to the CPIT wallet address
+corresponding to the stable pool and the user's ETH account address receives ETH.It can be seen that when
+the user converts the CPIT into ETH through the stable price pool, only the benefit of the increase in the
+number of CPIT can be obtained, and the interest of the price increase cannot be obtained.
+When the CPIT price reaches the anchored $1.0, the stable pool closes the ETH to the CPIT channel.However,
+the stable pool permanently retains the CPIT redeemed ETH channel for the Margin account.(（1CPIT＝$1)
+## Automatic trading system
+Thanks to the technical principles of the Ethereum main chain and the CPIT side chain, the agreement sets
+up an automated trading system, and the trading process is automatically completed in the main chain and
+the side chain, without manual intervention.
+In the early days of ecological construction, the price executed by the automated trading system was
+synchronized with the price of the stable pool ETH exchange CPIT.At a CPIT price of $0.5-$0.99, the buy limit
+to less than 200 CPIT, and after the CPIT price reaches $1.0, the buy limit is cancelled.
+The buy user writes the purchase quantity in the CPIT wallet, the system automatically calculates the
+required ETH quantity and checks the number of ETH in the side chain wallet. When the ETH quantity is
+insufficient, the system calculates the difference and transfers the ETH to the specific SPV address on the
+main chain. The SPV address is locked and a Simplified Payment Verification is created to be sent to the
+sidechain.When the number of ETH in the wallet on the side chain is satisfied, the buy user's buy form will be
+displayed on the side chain.
+After the selling user selects the buying form of the buying user in the CPIT wallet, the system automatically
+checks the selling user's CPIT wallet, and if the CPIT quantity satisfies (greater than or equal to) the number
+of purchase orders, the transaction will be automatically executed.
+Execute the transaction: On the side chain, the buy user's ETH is automatically transferred to the sold user's
+CPIT wallet, this transaction will create a Simplified Payment Verification sent back to the main chain, the
+proof contains the buy user and the sell user in the SPV The ETH lock balance in the locked address.The CPIT
+of the selling user is automatically transferred to the CPIT wallet of the buying user, and the transaction is
+completed.
+Automated trading is very important in the ecosystem. Before the exchange opened the CPIT trading pair, a
+convenient, fast and secure trading channel was opened between the user and the user. After the exchange
+opened the CPIT transaction, the automatic trading system was also The user provides a special channel with
+completely anonymous transactions.
+# NODE CONSTRUCTION AND REVENUE
+In the early days of eco-construction, the CPIT agreement set a phased preferential process for early entrants:
+the CPIT exchange price increased from the initial $0.5, based on the increase in liquidity and eventually
+reached the anchored $1.0.In this anchoring process, the stable pool can be used to reserve sufficient digital
+assets, and the earliest subscribers can get twice the benefit of the CPIT price increase.
+CPIT is a stablecoins, so after the price reaches the anchored $1.0, the interest of the CPIT node is no longer
+the price of the cryptocurrency itself, but the number of CPIT multiplied and increased rapidly.
+After the initial 7.83 million pieces of CPIT entered the stable pool as the initial assets, how much will the
+number increase? We refer to the market value of the stablecoins-USDT of 3.2 billion USDT - need to have a
+408 times increase in quantity, and these growth They are all rewarded to nodes in the network through
+newly created blocks.The demand for future CPIT is equivalent to the market value of all cryptocurrencies of
+350 billion, and then to the global currency of 200 trillion, the demand will increase by 10 million times, so
+the participants of the CPIT ecology, especially the early joiners, Will get very huge benefits.
+In the early days of ecological construction, the stable pool provided 303 Producer nodes / 3,000 main light
+nodes / 9,000 light nodes for margin exchange. When the number of CPIT transferred out of the stable pool
+reaches 7.83 million,the ETH exchange CPIT channel is closed unless the reason for the increase in the price
+of the CPIT makes it open again
+Create a CPIT wallet and run initialization, which is a new node connected to the CPIT network.
+The core process of the new node initialization is to automatically search for the 7-layer prefix node
+according to the Merkel tree connection relationship and send 0.5CPIT to each node, then send 5CPIT to the
+root node and 1.5CPIT to the stable pool to complete the initialization.
+From this we know that the initialization of the new node in the suffix node will bring a huge amount of CPIT
+to each node that has already been run, which is also the first source of revenue for each CPIT participant:
+In the CPIT network, each node receives 5.0CPIT sent by the parent layer node and receives 0.5CPIT sent by
+each node in the 7-layer suffix node.
+Below we will follow the different nodes to explain how to build (expand) nodes to get benefits.
+## Full node
+Create a CPIT wallet storage 10CPIT and run initialization, the whole node has been set up, the node needs
+to perform node discovery every day, synchronize the latest block information, and the whole node without
+node discovery can not get the Merkel block reward.
+Source of income:
+• The suffix node initializes the sent CPIT: parent layer 5CPIT, and each node in the 7-layer suffix node is
+0.5CPIT.
+• Merkel. Block Reward: The full node does not directly receive the reward for the newly created block, so
+the agreement increases the block reward for the light node/primary light node/money coin node in the
+Merkel basic tree by 10%. Give the full node in the base tree.No matter which layer of the basic tree the
+whole node is in, it can be rewarded according to the connection relationship of Merkel tree. We define
+this reward as the Merkel block reward, which is obtained as follows:
+◇The root layer node obtains the parent layer node 2%/Child layer node 2%/leaf layer node 2%.
+◇All parent nodes share 10% of the root node /10% of the same layer node.
+• Eco-Building Reward: All nodes receive 2% of the parent node's margin.
+• Merkel Eco-Reward: The agreement increases the eco-construction rewards earned by nodes in the
+Merkel Basic Tree by 80% and rewards them to other nodes in the base tree.Regardless of which layer
+the node is in the basic tree, it is possible to obtain the ecological construction reward according to the
+connection relationship of the Merkel tree. We define this reward as the Merkel ecological reward,
+which is obtained as follows:
+◇The root layer node obtains the parent layer node 30%/Child layer node 20%/leaf layer node 10%.
+◇All parent nodes share 10% of the root node /10% of the same layer node.
+## Light node
+In the margin account has 200CPIT, you can apply to expand to a light node.30% of the deposit will be used
+for ecological construction awards. 70% of the deposit is free and can be transferred from the margin
+account for redemption or trading at any time.The light node qualification expires when the margin is
+partially or completely transferred out.
+Source of income:
+• The suffix node initializes the sent CPIT: parent layer 5CPIT, and each node in the 7-layer suffix node is
+0.5CPIT.
+• Block Reward: Light nodes can directly receive rewards for newly created blocks, with 3000 light nodes per
+shard equaling 17% of newly created block rewards.
+◇When the newly created block reward is 4CPIT, the light node gets 1.3056CPIT every 24 hours.
+◇When the newly created block reward is 5CPIT, the light node gets 1.6320CPIT every 24 hours.
+◇Whenever the CPIT in the stable price pool is reduced by 10%, the reward of the newly created block is
+automatically increased by CPIT, and the number of block rewards obtained by the light node increases
+simultaneously.
+• Ecological construction rewards: Light nodes receive 5% of the parent node's margin.In all suffix nodes,
+when the ecological construction award is only received by the interval node by 2%, the remaining 3% can
+be obtained.
+• Merkel Eco-Reward: The agreement increases the eco-construction rewards earned by nodes in the Merkel
+Basic Tree by 80% and rewards them to other nodes in the base tree.Regardless of which layer the node is
+in the basic tree, it is possible to obtain the ecological construction reward according to the connection
+relationship of the Merkel tree. We define this reward as the Merkel ecological reward, which is obtained
+as follows:
+◇ The root layer node obtains the parent layer node 30%/Child layer node 20%/leaf layer node 10%.
+◇ All parent nodes share 10% of the root node /10% of the same layer node.
+## main light node
+In the margin account has 1,000CPIT, you can apply to expand to the main light node.The light node can be
+upgraded to the primary light node after the margin account is supplemented with the CPIT.30% of the
+deposit will be used for ecological construction awards. 70% of the deposit is free and can be transferred
+from the margin account for redemption or trading at any time.When the margin is partially or completely
+transferred, the primary light node qualification is invalid.
+Source of income:
+• The suffix node initializes the sent CPIT: parent layer 5CPIT, and each node in the 7-layer suffix node is
+0.5CPIT.
+• Block Reward: The primary light node can directly receive rewards for newly created blocks, with 1000
+primary light nodes per shard equaling 33% of newly created block rewards.
+◇When the newly created block reward is 4CPIT, the main light node gets 7.6032CPIT every 24 hours.
+◇When the newly created block reward is 5CPIT, the main light node gets 9.5040CPIT every 24 hours.
+◇Whenever the CPIT in the stable price pool is reduced by 10%, the reward of the newly created block is
+automatically increased by 1CPIT, and the number of block rewards obtained by the main light node
+increases simultaneously.
+• Ecological construction rewards: The primary light node receives 10% of the parent node's margin.In all
+suffix nodes, when the ecological construction award is only received by the interval node 2%, the
+remaining 8% can be obtained. When the ecological construction award is only received by the interval
+node by 5%, the remaining 5% can be obtained.
+• Merkel Eco-Reward: The agreement increases the eco-construction rewards earned by nodes in the Merkel
+Basic Tree by 80% and rewards them to other nodes in the base tree.Regardless of which layer the node is
+in the basic tree, it is possible to obtain the ecological construction reward according to the connection
+relationship of the Merkel tree. We define this reward as the Merkel ecological reward, which is obtained
+as follows:
+◇The root layer node obtains the parent layer node 30%/Child layer node 20%/leaf layer node 10%.
+◇All parent nodes share 10% of the root node /10% of the same layer node.
+## Producer node
+In the margin account has 10,000CPIT, and you can apply to expand the Producer node.After the light node
+or the main light node supplements the CPIT in the margin account, it can be upgraded to the Producer
+node.30% of the deposit will be used for ecological construction awards. 70% of the deposit is free and can
+be transferred from the margin account for redemption or trading at any time.The Producer node
+qualification expires when the margin is partially or fully transferred.
+Source of income:
+• The suffix node initializes the sent CPIT: parent layer 5CPIT, and each node in the 7-layer suffix node is
+0.5CPIT.
+• Block Reward: The Producer node can directly receive rewards for newly created blocks, and the 101
+Producer nodes of each shard are equally divided by 40% of the newly created block rewards.
+◇When the newly created block reward is 4CPIT, the Producer node gets 91.247525 CPIT every 24 hours.
+◇When the newly created block reward is 5CPIT, the Producer node gets 114.05940CPIT every 24 hours.
+◇Whenever the CPIT in the stable price pool is reduced by 10%, the reward of the newly created block is
+automatically increased by 1CPIT, and the number of block rewards obtained by the Producer node
+increases simultaneously.
+• Eco-Building Reward: Get 15% of the parent node's margin.In all suffix nodes, when the ecological
+construction award is only received by the interval node 2%, the remaining 13% can be obtained.When the
+ecological construction award is only received by the interval node by 5%, the remaining 10% can be
+obtained.When the ecological construction award is only received by the interval node by 10%, the
+remaining 5% can be obtained.
+• Merkel Eco-Reward: The agreement increases the eco-construction rewards earned by nodes in the Merkel
+Basic Tree by 80% and rewards them to other nodes in the base tree.Regardless of which layer the node is
+in the basic tree, it is possible to obtain the ecological construction reward according to the connection
+relationship of the Merkel tree. We define this reward as the Merkel ecological reward, which is obtained
+as follows:
+◇The root layer node obtains the parent layer node 30%/Child layer node 20%/leaf layer node 10%.
+◇All parent nodes share 10% of the root node /10% of the same layer node.
+# SPECIAL REWARD
+## Air drop award for agreement expansion
+When the CPIT trading price fluctuates by 1%, the protocol will randomly rate the CPIT of n to the node:
+Airdrop ratio:
+• A 50% airdrop is given to the Producer node, which is equally divided by all Producer nodes.
+• 50% airdrop to all nodes, based on the number of CPIT in the Storage Account.
+For example, the protocol needs to create 100,000 new CPIT and airdrop. There are 500 Producer nodes in
+the system. There will be 50,000 CPIT divided into 500 Producer nodes, and each Producer node gets 100
+CPIT.
+There are also 50,000 CPIT airdrops for all nodes. If the total number of CPIT in the user Storage Account in
+the side chain is 500,000, the ratio of airdrop is 5/50=10%.when a user's storage account has 10 CPIT. will get
+1CPIT of airdrops. When a user's storage account has 100 CPIT, it will get 10 CPIT.
+## Ecological core reward
+• The core of ecological promotion:
+Six nodes in the parent layer are initialized, and the total margin of all suffix nodes reaches 100,000 CPIT, Get
+1 % of all node margins.
+• The core of ecological construction:
+There are 6 nodes in the parent layer to complete initialization. The total margin of all suffix nodes reaches
+500,000 CPIT. At the same time, there are 2 ecological promotion cores in the suffix node, and 1% of the new
+margin under the ecological promotion core is obtained, and other new margins are obtained 2% reward.
+• The core of the ecological community:
+There are 6 nodes in the parent layer to complete the initialization. The total margin of all suffix nodes
+reaches 1 million CPIIT. At the same time there are 2 ecological construction cores in the suffix node, and 2%
+of the new margin under the ecological promotion core is obtained,and 1% of the new margin under the
+ecological construction core is obtained, and other new margins are obtained 3% reward.
+## Early entrant offers
+Initially, early users only need ETH worth $0.5 to redeem to 1CPIT. As the number of CPIT tradables increases,
+the ETH value needed to convert 1CPIT gradually increases from $0.5 to $1.0, which allows early entrants to
+not only benefit from increased CPIT numbers. , but also the benefits of CPIT price increases.(Please read the
+attached table for detailed exchange rate changes)
+## The margin of early participants will float
+For the root node that wants to be the light node /main light node/Producer node, the margin will be
+reduced by 5 % when each parent node completes initialization.The margin can be reduced to 70% at most,
+that is, after the 6 parent nodes complete the initialization, the 7th node completes the initialization margin
+and will not float.The margin float is a special bonus for early builders, and the agreement stops the margin
+float when the CPIT price is $1.0.
+## Early builders reward and ecological core green channel
+Before the CPIT sidechain goes online, it is necessary to pass the internal test of the developer and the public
+test of early user participation. During the internal test, a small number of blockchain enthusiasts are allowed
+to participate in the test. Please send us an E-mail to get the test Qualification and test address.After the
+internal testing, we will open the public test, public test for about 14 days, early users participating in the
+public test, we give the following special rewards:
+• There are 10 new nodes in the parent layer, and all suffixes new nodes have 50
+◇Reward the new node to initialize the dedicated CPIT100.
+◇Obtain temporary qualifications for the core of ecological promotion and enter the ecological core green
+channel assessment period:
+On the 21st day of the end of the public test, 6 of the parent layers complete the node initialization, and 36
+of the sub-layers complete the node initialization, permanently obtaining the promotion core qualification.
+• There are 20 new nodes in the parent layer, and all suffixes new nodes have 50.
+◇Reward the new node to initialize the dedicated CPIT200.
+◇ Obtain temporary qualifications for the core of ecological construction and enter the ecological core
+green channel assessment period:
+On the 21st day of the end of the public test, 6 nodes in the parent layer are initialized, 36 nodes in the child
+layer are initialized, and 216 nodes in the leaf node are initialized to obtain the core qualification for
+ecological construction.
+• There are 50 new nodes in the parent layer, and all suffixes new nodes have 300.
+◇ Reward the new node to initialize the dedicated CPIT500.
+◇ Obtain the temporary qualifications of the core of the ecological community and enter the ecological
+core green channel assessment period:
+On the 21st day of the end of the public test, there are 6 completion node initializations in the parent layer,
+36 completion node initializations in the sub-layer nodes, 216 completion node initializations in the leaf layer
+nodes.and 1296 completion nodes in the leaf layer suffix nodes initialization.Permanently acquire core
+qualifications for ecological communities.
+During the public test period, the CPIT wallet will add a node initialization special account to store the
+rewarded node initialization dedicated CPIT. After 21 days, the node initialization account will be cleared and
+removed.
+# Contact information
+If you have any ideas or want to participate in the project, please feel free to send an email to the email address
+on the first page.
+For the latest version of the white paper please visit:
+www.cpitoken.io
+## ATT Early entrant,CPIT exchange price increase data 
