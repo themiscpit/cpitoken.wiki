@@ -1,4 +1,5 @@
 **CPIT**
+
 A stable coins with a central bank intelligence algorithm
 Themis (themis@cpitoken.com)
 Version 0.99.1 (June, 19, 2019)
@@ -6,6 +7,7 @@ For the most updated version, see:
 www.cpitoken.io
 
 **ABSTRACT**
+
 In today's global integration, what kind of trading medium do people need to use to implement the trading
 process? The answer is a common currency like the US dollar.However, the world is diversified. Because of
 the protection of each economy, the US dollar cannot be freely circulated as people hope. Even in the field of
