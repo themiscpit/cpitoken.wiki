@@ -108,3 +108,48 @@ In this section, we will explain the following: • The quantity theory of money
 assets. • How CPIT achieves price stability: a detailed description of decentration token stabilization
 agreement and how to “stable”. • How does the CPIT protocol determine the expansion and contraction of token supply based on
 exchange rates. • How these actions enforced by the agreement motivate speculators to use CPIT as a trading medium, even in the short term 
+## The quantity theory of money
+History shows that with market ups and downs, people are more likely to make crazy and panic decisions in a
+fragile economy.During the economic boom period, people have sufficient economic conditions and high
+purchasing power, which has led to an increase in the price level, which also fuels the demand for wage
+increases, which means that people will have more money.It is such an "inflation spiral" that took place in
+Germany in the 1920s, Brazil in the 1980s and Argentina in the 1990s.
+In the same way, during the economic recession, people are afraid of buying things, causing prices to fall, and
+then people further postpone purchases, causing prices to continue to fall.This is the so-called "deflation
+spiral" - this happened almost in the economic crisis of 2008.In both cases, any responsible central bank can
+intervene to cut off these highly disruptive feedback loops.But how did the central banks intervene?
+Imagine having a certain price level in an economy—for example, a predefined “package of goods” is worth
+$100.Then the quantity theory of money believes that if you multiply each person's bank deposit by 2, then
+the same "package of goods" will be worth $200 in the long run.Why? Although the nominal currency of
+each person has doubled, the actual value of the goods remains the same.This means that people should be
+willing to buy goods of the same value in twice the previous currency. 
+This principle is vice versa: if we put half of people's savings, then in the long run, the same "package of
+goods" should be worth only 50 dollars. Extending this concept, we considered a situation in which “the central bank tried to calm inflation”.High
+price levels and continued growth mean that people are “too willing” to spend money.In order to restore the
+price, we can limit this so that they have less money (as for how to do this, we will not talk about it for the
+time being).The same applies to deflation - people are not willing to spend money, we give them more
+money.This simple and important idea is that the central bank is stabilizing the price.Made by the
+grid.Although the central bank's tools for implementing monetary policy may be esoteric and difficult to
+understand, such as open market operations and un-invested capital2
+, the high-ranking central bank can
+accurately accomplish the following two things: • Expanding the money supply: If the central bank finds that the price level continues to fall, they pull
+the price level up by increasing the money supply. • Shrinking money supply: If the central bank finds that price levels continue to rise, then they put the
+price water by reducing the money supply go down flat. The expansion and contraction of the money supply can work because, as stated in the quantity theory of
+money, the long-term price level of an economy is directly proportional to the total supply of the currency in
+circulation.The following is one of the examples of this theory to maintain a stable coin price like CPIT: • Suppose you want to implement a fiat money hook like CPIT for $1 = 1 token.Then, according to the
+exchange rate with the linked currency, the supply of tokens can be increased or tightened
+proportionally. • First, let's talk about the total demand.Conceptually, total demand describes the total number of
+people's demand for tokens:
+Total demand = token price * total number of tokens in circulation
+This is also known as the capitalization of the token, because the capitalization also describes the
+total value of the token. • If x is used to indicate the amount of tokens in circulation, that is, the amount of tokens
+supplied.Assuming the demand growth over the past few months has made the token current price at
+$1.10, then:
+Demand = $ 1.10 * x • To make the token recovery pegged to $1, assuming the demand is constant and let y be the expected
+circulation quantity, then:
+Previous demand = $ 1.10 * x After demand = $1.00 * y Previous demand = After demand
+• The y that is solved is the token supply of $1.10 for the token to be restored to $1.00:
+Y = X＊1.10
+As roughly estimated above, the quantity theory of money found that if the transaction price of CPIT is
+temporarily set to p, too high or too low, then the agreement can multiply the long-term price to $1.00 by
+multiplying the existing supply by p. There are also some technical details that we will cover in subsequent chapters, including how fast theprotocol needs to respond, etc. but the core idea is to maintain long-term hooks just measure the CPIT price and adjust the token supply accordingly Just fine.
