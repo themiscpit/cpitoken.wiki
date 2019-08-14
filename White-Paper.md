@@ -364,3 +364,444 @@ to (before the long-term price predicted by the number of currencies is effectiv
 are sufficient liquid assets and the providers of these liquid assets believe that the CPIT agreement can
 restore the CPIT supply to the peg level before the liquidity is exhausted, then we should expect no matter
 what the token price and what kind of asset or index Hooks, the deviations that occur will be minimal.
+
+# APPLICATION CASE OF STABLE COINS
+Market expansion
+People living in developed countries often think that it is natural to have a stable currency.If you are born in
+the United States, you can use the dollar without restrictions, or use the euro arbitrarily within the EU, and
+then you will wonder why the world needs a stable currency.However, in countries with weak systems and
+unstable currencies, hyperinflation is very common.In these markets, we strongly expect to have a
+price-stable cryptocurrency.
+According to a public report in the third quarter of 20173, Egypt is experiencing a high inflation rate of 32%
+per year, 23% in Argentina and 16% in Nigeria, and this is only data for some countries with relatively stable
+government – remember There are also countries like Venezuela, which currently have an annual
+inflation rate of around 741%, which is even more serious in 2018.What if your assets are evaporating at a
+rate of 741% per year? Faced with the rapid depreciation of local currencies, people are looking for other
+outlets, and often the first choice is to flock to the US dollar.This phenomenon is called "dollarization."In
+general, there are three forms:
+• First, a large percentage of people will pay in US dollars without local government coordination, rather
+than local currency.real In fact, in some countries in Central Asia and sub-Saharan Africa, there is no official
+coordination as soon as possible, and the US dollar is also The amazing speed develops into real money.For
+example, in the two years from 2006 to 2008, the dollar in the Seychelles region The ratio has increased
+from 20% to 60%.
+• Second, although government capital controls can effectively limit the “transit” of the US dollar, citizens of
+the country may still have a demand for the US dollar.During the period of capital control in Argentina
+from 2011 to 2015, the dollar black-blue dollar (for the black market dollar-Argentine) was an open
+secret.At that time, the daily trading volume of the black market dollar was between $10 billion and $40
+billion, and the exchange rate was 25% to 30% higher than the official offer.These black market exchange
+rates are even publicly released in large local newspapers, although this is illegal in the eyes of the
+authorities.
+• Third, the extreme development of currency depreciation will likely result in the government's decision to
+switch to the US dollar, as in Zimbabwe in 20094.Today, the entire country is in demand – ensuring the daily
+transportation of dollar notes and coins.
+Is there an opportunity for this? Whether the government supports dollarization or not, citizens, banks and
+governments will incur large expenses on the “import” of the US dollar.However, if it's a cryptocurrency - a
+cell phone can transfer millions of dollars - this seems to be a great alternative to paper dollars in all
+dollarization scenarios.
+Finally, it is concluded that there are indeed many people in countries with high inflation rates using
+Bitcoin.However, Bitcoin does not really liberate people from the local unstable currency – because its own
+price is not stable.For example, if Bitcoin is in a period of depreciation, then from a usage perspective, there
+is no significant difference from the local depreciating currency.As long as a few times, people will start to
+seek new, stable alternative currencies very clearly - then there needs to be such a currency.Therefore, the
+stable price of the currency will become the killer of the rapid depreciation of the currency in the developing
+economies.In extreme cases, the next country that has given up its currency, like Zimbabwe, is likely to
+accept and use a stable digital currency compared to the “import” transition to dollar notes and coins.
+Immediately, Christine LaGarde, Managing Director of the International Monetary Fund, proposed in his
+speech in 20175:
+For countries with weak institutions and unstable currency prices, instead of accepting the currency of
+another country, such as the US dollar, it is better to realize that the use of digital cryptocurrency is also
+growing.In this regard, we call it Dollarization 2.0.
+The experience of the IMF shows that there is a threshold for this, and once this threshold is exceeded,
+the coordination of new currencies will change exponentially. Dollarization,In Seychelles, for example,
+jumped from 20% cent in 2006 to 60% per cent in 2008.
+However, why should citizens hold cryptocurrencies instead of dollars, euros or pounds? Because it will
+be better than getting notes Easier and safer, especially in remote areas.Also, because cryptocurrencies
+actually become more stable.
+For example, they can be issued in 1:1 against the US dollar or "Basket of currencies"By a reliable,
+pre-set gauge Then, the algorithms that can be monitored are managed by an “intelligent rule” that
+even reflects the changing macroeconomic environment.The token is issued completely and
+transparently.In many ways, cryptocurrencies pose challenges to existing monetary and monetary
+policies
+# "THE POST-USD ERA"
+By linking to local currencies, the cryptocurrency shoulders the efforts of all central banks to secure the
+purchasing power of money.In other words, the CPIT peg to the dollar makes it efficient to mimic the Fed's
+efforts to stabilize the dollar.But if CPIT is favored by more and more users over time and becomes as popular
+as credit cards, cash or the dollar itself, it will replace the dollar as a universal cryptocurrency.
+## Linked CPI (consumer price index)
+If CPIT starts to take up a large share of global trading volume, then we can assume that some commodities
+are first sold at CPIT pricing.In such a world, the CPIT protocol can update hooks to assets or indices that are
+independent of any local currency—most likely linked to crap-denominated “packages”.This is similar to the
+Fed’s current link to CPI to maintain the stability of the dollar’s purchasing power.If developers find that their
+built-in inflation is good for the economy or the system, then the new link can even take into account
+inflation targets of up to 2%, just like the Fed.
+We envision a range of potential advantages of this mechanism.First, unlike the Fed, CPIT implements
+monetary policy through a transparent decentralization algorithm with no direct human input.We
+acknowledge that there may be unknown risks in a fully automated monetary policy.But we also believe that
+since CPIT is the first verifiable agreement for fully automated monetary policy technology, we will see the
+research progress of this algorithm's monetary policy as usage increases.
+In addition, the monetary policy implemented by the CPIT agreement linked to CPI is independent of any
+government.At a higher level, we believe that the government will provide its citizens with two key services
+to maintain control over the money supply: verifiability and price stability.In terms of verifiability, the
+government helps protect citizens from counterfeit currency; in terms of price stability, the central bank
+helps stabilize macroeconomic needs and, in some cases, manages unemployment – this is what the
+Fed calls “double mission” .With the advent of Bitcoin and its solution to the "double spending" problem,
+the need for centralized verifiability has disappeared.For the first time, CPIT eliminates the need for
+decentration price stability.However, perhaps because of good intentions and consideration of “absolute
+protection”, those governments with integrated central banks always have the incentive to print money to
+avoid fiscal debt.We envision that once citizens should choose CPIT technology rather than local currency, an
+independent, transparent, crypto-based monetary policy will provide society with unprecedented
+responsibilities in history.
+## Linked to CPI (consumer price index) or exchange rate measurement of a package of goods
+Decentralized Schelling point mechanism: This completely decentralized approach is to determine the
+exchange rate through the Schelling point mechanism.Its operation process is roughly as follows:
+• Anyone in the mechanism can vote based on the average exchange rate over the past 5 minutes;
+• All voting results are consolidated and cleared every 5 minutes and calculated based on the
+proportion of tokens held by the voters.In other words, the more tokens you hold, the more weight
+your vote will have;
+• The weighted median obtained is the true exchange rate; in addition, the estimates at the 25% and
+75%th positions after weighting are calculated;
+• Users who guess between the 25% and 75% positions will receive a preset quantitative CPIT as a
+reward.This reward not only encourages people to vote, but also encourages everyone to form a
+consensus mechanism;
+• Users whose guess values are outside the 25% and 75% may be penalized for cutting some shares.
+By "weighting according to token ownership", "selecting the median" and "consensus reward mechanism", as
+long as no one in the CPIT voting has more than 50% of the voting rights, the plan largely protects itself from
+Affected by bad actors.In order to motivate enough users to participate in the voting, the development of
+reward mechanisms and punishment rules are necessary.
+If the design of these incentives is correct, then the result is that CPIT can provide bitcoin (if a miner claims
+that he mines more than 50% of the CPU, then he is equally vulnerable) and Ethereum (whether the POS
+mechanism should be implemented) ) the same level of security.But we firmly believe that we can make cpit
+develop steadily by setting the right incentives.In any case, the Schelling Point mechanism provides an
+effective way to link CPI (consumer price index) or a package of goods exchange rates for the CPIT blockchain
+project.
+One final point: If the CPIT Linked to CPI, then the critics are likely to say "it can only meet one of the Fed's
+current two missions."To be more specific, it can achieve price stability, but it will ignore unemployment.But
+this shortcoming can actually be solved - think about how the Fed stabilizes the level of employment? Think
+more creatively, which is actually similar to the hourly price of stabilizing labor.
+Imagine that during the economic turmoil, the decline in the demand for labor in the enterprise led to a
+decline in the price of workers' labor, which ultimately led to unemployment.To alleviate this situation, the
+Fed has increased the printing of money to help the economy, and expects the economy to re-employ
+manpower through this currency, pushing labor prices back to high places.
+But the CPIT protocol can create a token for the unemployment problem like the Fed – CPIT can simply
+include labor prices in the exchange rate and upload it to the blockchain.To be more specific, in the “ a
+package of goods” used to calculate CPI, the CPIT protocol will simply include the average unit labor time
+price of workers in the entire economy.Through this minor revision, we believe that CPIT can maintain the
+Fed's “dual mission” while maintaining the decentration advantages of completeness, transparency and
+protocol execution.
+Avoid macroeconomic depression
+Imagine the circulation of a cryptocurrency that transcends the world of fiat currency .All savings are made
+through Bitcoin, and all goods are priced and paid in bitcoin - from groceries to petrol, from new cars to new
+homes.So, if a certain bitcoin loan service caused a series of subprime loans to deteriorate, it eventually
+caused the recurrence of the 2008 economic crisis?
+Because there is no “Bitcoin FED”, the risk of a recession turning into a full-scale macroeconomic recession
+is real.Many economists believe that the Fed’s move in the 2008 economic crisis saved the world from
+another Great Depression.The logic behind this belief is simple.Imagine that we are in a period of economic
+recession, the demand for commodities is declining, and the reduction in people's purchasing power usually
+means that prices fall.But since faced with falling prices, why do you want to renovate your home at 10
+bitcoin instead of waiting until next year when the value may fall to 5 bitcoins? So, demand will fall further,
+leading to further prices. Fall, and so on, go back and forth and enter a cycle of prophecy that is constantly
+self-fulfilling.This phenomenon is known as the “deflation spiral”, and this phenomenon is known because
+during the economic crisis of 2008, this phenomenon caused great damage to productivity.Keynesian
+economics6 believes that these highly destructive spirals can be broken by expansionary monetary policy,
+which creates more money during periods of falling prices.However, this is not possible with existing
+cryptocurrencies because their money supply is fixed.On the other hand, this smart expansion of the money
+supply is what the Fed did in 2008 to prevent the resurgence of the Great Depression, and it is the built-in
+content of our CPIT agreement.
+The rapid development of cryptocurrency technology can provide better quality services for people in
+high-inflation economies than local currency; provide digital asset traders with a more convenient and stable
+asset than cash; promote cryptocurrency capital markets and The formation of a complete blockchain
+economy.In such a future world, the government will do a good job of "supporting this kind of
+cryptocurrency that is still stable in the face of macroeconomic turmoil."In fact, even if the government does
+not do so, citizens will even ask for it.
+# OTHER ATTEMPTS TO STABLE COINS
+We believe that an in-depth understanding of previous attempts and similar projects that are being tried is
+critical to our development.Below, we list all the similar stable currency trials we know, and in our opinion,
+why they didn't succeed:
+BitShares (BTS)
+The following explains how Bitshares (bts), a stable currency, works:
+• First, there are two types of tokens, Bitshares (BTS) and BitUSD, which are similar to CPIT.
+• BTS has designed its original Market Linked Assets (MPA) exchange for BitUSD using its blockchain, so
+there are always people willing Sell these two assets.
+• People can do two things: “do more” BitUSD – wait for their value to get revenue; or“short”
+BitUSD – means Earn profits when prices fall;
+• If you choose“do more” BitUSD, you only need to buy it in US dollars according to its listing price –
+if the subsequent price rises, you can sell and get profit at the market price;
+• If you choose“short” BitUSD, depending on the exchange rate, you will buy a $1 BTS, and the
+blockchain will lock it for 30 days, and then there will be several nuances:
+◇ If the price of BitUSD rises, then the BTS you get will decrease after 30 days.
+◇ If the BitUSD price rises sharply, you may be asked to make a margin call or lose
+all BTS.
+◇ If the BitUSD price falls, you will get more BTS.In this case, when you put your $1 BTS into the
+blockchain, the blockchain will do the following:
+Δ created a new BitUSD .
+Δ The new BitUSD was sold to someone and thus effectively increased the supply of BitUSD.
+Δ This is also the “short” phenomenon in real life, but you don’t need to worry about “short”
+the currency – you only need to sell the BTS and buy it back. As for the profit and loss, it
+depends on the specific price of BitUSD.
+◇ BitUSD only exists when people want to participate in short-term tightening.If no one wants to
+use the BTS to tighten the supply of BitUSD, there is no BitUSD at all.
+◇ You can sell BitUSD to someone, or you can automatically repay it to someone who has a short
+contract.If you choose the latter, the supply of BTS will increase, pushing up the price of BitUSD.
+In general, the BTS protocol has several flaws that are completely destructive for the implementation of a
+stable currency:
+• The BitUSD link is used by BTS as the ultimate lender to maintain and support the fragile
+self-reinforcing mechanism, not the agreement itself.The reason why the BTS is worth $1 is because
+everyone thinks it is worth $1. Because of this, people continue to be short and only keep their prices
+floating above $1.If one day, people think that BitUSD should be worth $100, then the balance will be
+adjusted to $100.The most likely reason for maintaining such a long-term stable price is that the BTS as
+the ultimate lender can force it to be linked to $1 when someone attempts to break the balance.But the
+cost of doing so will undoubtedly get higher and higher, and then it will lead to the complete collapse of
+BitUSD as a stable currency.By the way, when we explain this to our friends, he immediately suggested
+that we raise millions of dollars to destroy this mechanism and link the balance to a new price, which is
+undoubtedly profitable - George Soros In this way, the Bank of England was successfully
+destroyed.Please note that this is quite different from CPIT agreement, which enforces a negative
+feedback loop to ensure that its price is tied to $1.
+• The original intention of BTS was not to “ become a stable currency ” but to “ become a market
+forecast”.Even in our opinion,The above deficiencies are enough to completely destroy a stable currency, but
+it is also important to keep in mind that BTS is far more effective than stable currency.Big – it is a broad
+market forecasting mechanism.You can place a bet on anything through the platform.Because of this,We
+guess (even if we are not sure) that the original intention of bts research and development is not even a
+stable currency, and you have it on its platform.Bts is just a pleasing coincidence that proves how widespread
+their platform applications are.
+Maker Dao
+We personally think the Marker Dao project is somewhat difficult to understand.In other words, we do
+believe that it is a problem as a widely spread “intermediary currency”.
+• Agreements based on user asset reserves are mostly vulnerable to “black swan events”.The
+MakerDao protocol we understand needs To be collateralized by ETH, and to subsidize MakerDao
+tokens, which are about half of the total value of ETH, according to the exchange price.because The
+subsidized MakerDao token is less valuable than the mortgage, so MakerDao's contract can always
+ensure that its token is held The person can get a compensation of 0.5 ETH - as long as the value of
+ETH is not cut more than half.If you really cut more than half It seems that the agreement is that
+MakerDao needs to immediately "append" a deposit worth 0.5 ETH, but this will lead to
+disasterSexual price fluctuations.
+We don't know how the MakerDao mechanism handles this problem.In addition, this seems to be the
+problem faced by all reserve-based agreements.On the contrary, if the price of the token begins to
+decline, the CPIT agreement can easily issue more CPITBonds. If after a period of time, the unmanned
+person is willing to purchase the bond currency due to the long sequence, the CPIT agreement will
+expire after the old bond currency expires. The amount of demand recovery is re-linked as soon as
+possible.
+Nubits
+The mechanism of this project is very interesting, but we have found some features that we think are enough
+to undermine mainstream adoption.
+The mechanism of this project is very interesting, but we have found some features that we think are
+enough to undermine mainstream adoption.
+• Tokens are created by “voting the token custodian”.When people demand new tokens to maintain
+the hook, they must vote for a custodian to receive the new tokens, and then pray that the custodian
+will put the new tokens into the transaction to guarantee the token price. Normal hook.In our opinion,
+this mechanism is too weak.On the contrary, the new CPIT is issued to the Producer, which can be
+spread all over the world.
+• Does not depend on any exchange rate.It seems that people only decide the price of the tokens by
+voting according to their own wishes.This is obviously too fragile, because in our view, there are times
+when people have some illegitimate motives to increase or decrease the exchange rate to their
+advantage, and then cause the hook to break.In addition, it seems that the hook of this project is not
+as highly accurate as CPIT or BTS.
+• Depositing interest on tokens will result in long-term inflation.In order to propose tokens from
+circulation, Nubits provided token holders with a one-year “storage” interest.This can be done, but
+a year later, when they want to raise the principal plus interest, it will cause a surge in the supply of
+tokens.We are very skeptical about whether Nubits will solve this problem in the future, because they
+don't seem to have a mechanism that really reduces the supply of tokens.
+Tether
+This project is very interesting, but in our opinion Tether is not a cryptocurrency - they store exactly $1 in
+reserves for each Tether coin, and then assure people that whenever they can be destroyed by destroying
+Tether to Dollar.For us, this is basically like a company taking deposits and then issuing its own tokens, much
+like the eGold approach of the 1990s.Although this can certainly work in the short term, we believe that this
+reserve-based approach has huge flaws.Tether and other reserves-based projects can provide short-term
+advantages for token stability, but this approach sacrifices most of the advantages of cryptocurrency —
+decentration and anonymity.
+• There is a huge risk for all companies that use the currency as a reserve – just like eGold – there
+is always the possibility of being shut down.Tether team has exceeded the legal restrictions on
+regional currency holdings by regional banks, and it is not clear how long they can escape.
+• For Tether or any other reserve-based token, the holder has full control over the money supply, and
+this alone can cause the project to fail.
+• These tokens can never really replace the fiat currency. because they do not have any built-in
+monetary policy.If Tether is always a fraction of the dollar supply, its stability will be completely
+compromised because the Fed no longer affects supply.In contrast, CPIT spot monetary policy
+provides a smooth transition from the current linked currency to the future linked consumer
+consumption index.
+Libra
+At the time of this white paper, we got the news from the Libra white paper. We can't understand Facebook's
+behavior. Although Libra's goal is to become a global currency to replace the US dollar, but completely different
+from CPIT: Facebook turns out to be the alliance chain. The way, this is completely contrary to the original
+intention of Nakamoto and Vitalik to build a blockchain, because Facebook can not achieve decentration, although
+BM lost part of the decentration of EOS in order to improve TPS,
+But the decision is still in the hands of users, miners and maintainers.
+controlled by multiple agencies, is more like a sub-dollar issued with blockchain technology, which is not what we
+want.
+Libra still has three issues to face:
+The first problem is that the endorsement of the dollar requires KYC, which will make another feature of the
+cryptocurrency disappear - anonymity。whether the cryptocurrency without anonymity will be recognized by the
+user, we are in doubt.
+The second problem is that, as faced by USDT, it is impossible to give a full proof of bank deposits, because this
+huge amount of dollars will exceed the local laws in any country or region.
+The third question is: Similar to what Basis faced at the time, Libra's release will impact the existing status of the
+fiat currency. At present, Facebook is facing the Fed and even the US Congress, the European Union and other
+governments or economies. The result is that Libra has become a digital dollar, but after becoming a
+representative of the FED, can Facebook's Libra be accepted by other economies?
+Below, this white paper begins with a more important section on how to release CPIT and build a CPIT
+ecosystem.The following contents include:
+• CPIT ecosystem: How to quickly form a complete ecosystem to keep the CPIT stable.
+• Two important features: a description of the stable pool and the automated trading system.
+• Node building and revenue: Get huge benefits for users, miners and community builders.
+• Special rewards: Engage early adopters to participate in the construction and development of
+ecosystem.
+# CPIT ECOSYSTEM
+From the experience of the Basis project, we understand and value the importance of “ecological
+construction and development speed”, so we take into account the interests of all participants in the CPIT
+agreement.For early entrants, the agreement will give more benefits, especially those who have great
+contributions in ecological construction, and the agreement sets special rewards.
+In order to allow more non-technical users to easily understand the source of their interests, in the
+eco-section we will reduce the terminology and use as easy to understand language and graphics as possible
+to illustrate what we want to present.
+We will invite the Producer and the Core users of ecosystems to join our community maintenance, because
+for CPIT, we adopt a decentration, chain-down and chain-based governance approach: first, the chain
+community will reach an upgrade plan, and then the chain will be User voting, support for more than 1/3 of
+the number of votes can be implemented, otherwise no one can modify the agreement.
+Unlike the high-volatility cryptocurrency such as Bitcoin and Ethereum, when the CPIT price reaches the
+anchored $1.0, the income of the investor or eco-builder in the CPIT is not derived from the price fluctuation
+of the cryptocurrency, It comes from the continuous increase in the number of CPIT.
+By the end of 2018, the market value of cryptocurrency is about $350 billion. In theory, the corresponding
+demand for CPIT circulation is about 350 billion CPIT. It is assumed that by 2022, CPIT-priced "a package
+goods" ,will be linked and CPIT becomes a universal encryption. the demand for CPIT may reach about 200
+trillion which is also the amount of Fed's issuance to the US dollar.
+So from the initial 7.83 million CPIT into the stable pool as the initial assets, to 350 billion and the final
+demand of 200 trillion, CPIT needs high-speed growth to meet market demand..
+Founding issue
+ETH-based smart contract sidechain technology
+Consensus mechanism: DPOS (main chain POS)
+Asset transfer verification method: asymmetric two-way anchor
+Asset transfer custody mode: spv proof mode
+Privacy Transaction: Ring Confidential Trading Algorithm
+The total number of issues is 5,000,000,000 CPIT (ERC20)
+10,280,000CPIT for early ecological construction
+4,989,720,000 CPIT for block rewards
+EARLY ECOLOGICAL CONSTRUCTION
+Into the Stable pool
+Inject 7,830,000 CPIT into the stable pool, theoretically, satisfying 303 Producer nodes, 3000 main light nodes,
+9000 light node margins in three network segments.
+Private promotion website reward
+A total of 1,000,000CPIT, through the detection of the private promotion website, can get 200CPIT rewards
+every month, until 1,000,000CPIT rewards are all issued.
+• Any CPIT user can download the website installation package, build a private promotion website, and
+upload promotional materials and materials.
+• After the user's private promotion website is online, fill in the website address in the CPIT wallet to check
+through the block link.
+• Detect and promote the website connection rate on the 1st to 10th of each month, and award the reward
+every 15-20 days.
+Early promoter reward
+A total of 1,000,000 CPIT, each eligible advertisement will receive 100 CPIT rewards until 1,000,000 rewards
+are fully issued.
+• Any CPIT user can post information about CPIT via Twitter, MicroBlog, Block Forum, etc., click or comment
+more than 10,000 times.
+• Send us an E-mail to provide information and receive a CPIT wallet address.
+Exchange cooperation reward
+With a total of 450,000 CPIT.we will recognize the exchange's open CPIT trading pair after the CPIT price
+reaches $1.0.
+• The exchange for the first open trade pair rewards 200,000 CPIT.
+• The second open trade pair rewards 100,000 CPIT.
+• The third open exchange pair rewards 50,000 CPIT.
+• The fourth open trade pair exchanged 30,000 CPIT.
+• The exchange for the 5th open trade pair rewards 20,000 CPIT.
+• The exchanges for the 6-10th open trade pair are awarded 10,000 CPIT.
+• Send us an E-mail to provide information and receive a CPIT wallet address
+# PARTIAL TECHNICAL DESCRIPTION
+## Create CPIT Wallet on Side Chain
+The CPIT side chain wallet is created by the private key of the Ethereum main chain account.When the
+Ethereum account address is imported or created on the side chain, the private key generates a CPIT wallet
+on the side chain, and the private key manages the main chain Ethereum account address and the side chain
+CPIT wallet address, the CPIT wallet is created as a new node.
+Due to the adoption of the RingCT algorithm, the transaction records on the side chain are not disclosed to
+non-traders, which protects the user's transaction privacy.
+Set up three accounts in the CPIT wallet.
+• Margin account: When there is a corresponding amount of CPIT in the CPIT wallet in the margin account,
+you can apply to become the light node , main light node , Producer node.
+• Storage account: Only the CPIT in the storage account will be counted.When the agreement performs CPIT
+expansion, the airdrop ratio of the node is determined by the number of CPIT of the storage account in the
+wallet. When the agreement is added to the Producer node, the application of the CPIT of the storage
+account to enter the margin account is preferentially accepted.
+• Trading account: When the user wants to sell CPIT, the CPIT needs to be transferred to the trading account,
+and the CPIT of the trading account is locked on the side chain.
+It is free for the user to transfer money to other user wallet addresses on the CPIT side chain, but it is
+necessary to consume the Gas when moving the CPIT from the side chain wallet to the ETH account address
+on the main chain and operating the CPIT on the main chain ETH account address.
+## New node initialization
+When the CPIT node is created, the system randomly generates the node id. The node id is fixed and the local
+node is marked as local-CPIT.The new node connects to other nodes in the network through the node id of
+the prefix node.
+The new node initialization needs to store 10CPIT in the CPIT wallet to complete. The system first reads the
+public node information, and after the ping-pong handshake is completed, it writes it to the K bucket.The
+new node automatically searches for the 7-layer prefix node according to the Merkel tree connection
+relationship and sends 0.5CPIT to each node. When the node's dit is greater than dkt, it is recorded as a
+K-bucket node, and the block information is synchronized.The new node automatically sends 5CPIT to the
+root node, and sends 1.5CPIT to the stable price pool to complete the initialization.
+## Node discovery
+In order to maintain the connection with the peer node, by default the CPIT node will send the version
+information to the peer node at least once every 10 minutes.Version contains the version information of the
+node, the block information and the time from the remote node.
+Once this message is received by the peer, it must reply with a verack.If it is willing to establish a peer
+relationship, it will send its own version message.Once the peer relationship is established, the node can
+send getaddr and addr messages to the remote node to obtain other peer node information.If no reply is
+received for more than 10 minutes, the node will consider the connection broken and mark the NODE ID.
+The node opens the CPIT wallet running node at least once a day and keeps it online for 30 minutes.
+Otherwise, other peer nodes think that the connection is disconnected and cannot provide the latest block
+information, which will not generate the Merkel block reward for the day.
+## Settings for Nodes
+node, synchronize all blockchain data, including various block bodies, transaction lists and other related
+information.The entire node does not need to rely on Merkel proof to verify the data.
+light node ，downloads the block header whenever there is a block appearing on the network, instead of
+downloading the state of the full amount of data, and sends a request for the Merkle proofs of the specific
+state required by the client to the primary light node. Instead of using LevelDB directly for direct storage.
+main light node, the primary light node receives the Merkle proofs request for the specific state required by
+the client, uses the distributed hash table in the Merkel tree structure to track the prefix node, and checks
+the light node/ Full node status information, and store the results of the three MPT calculations of
+staetrie/txtrie/receiptrie.
+Producer node, the only node with the block right in the CPIT side chain, when the hardware configuration of
+the coinage node is low, the root node/parent node/child node/leaf node, or parallel node is automatically
+entrusted according to the Merkel tree structure. Synchronize blockchain data, including Header and Body.
+## Merkel Patricia
+CPIT improves the ability of Ethereum Merkel Patricia tree to resist denial of service attacks (DOSa ttack) in
+the side chain. There are at least three or more parallel nodes in each hierarchical tree, and the primary light
+node uses distributed Hash tables to track the prefix nodes to reduce the depth of the tree, which also avoids
+the soft fork risk of the side chain.That is, when a node in the same tree exits or is not connected to the
+network, the primary light node first sends a Merkel proof request to the same node through the NODE ID
+instead of looking down the node, especially when paralleling in the same tree.
+When a light node is included in a node, a larger number of parallel nodes are very important.It is because of
+the Merkel tree that the CPIT node can be built and run on all private computers, laptops, and smartphones.
+The root node, parent node, child node, leaf node and parallel node of the same layer form a basic tree.
+Numerous basic trees form a larger Merkel tree. Nodes are connected by node id to form a tree. In theory, As
+long as there is a full node connection in the entire Merkel tree, the entire CPIT network can be guaranteed
+to operate.
+The Producer node and the light node need to rely on the full node synchronization information in operation,
+so the whole node will be obtained according to the relationship between the number of Producer
+nodes/Main light nodes/light nodes and node id in the basic tree—Merkel District Block rewards.
+## Sharing
+CPIT agreement uses Sharing to improve TPS, and uses the node id link in the Merkel tree for cross-chip
+communication to ensure metadata synchronization, which makes network fragmentation robust.
+Each shard has 3000 light nodes, 1000 main light nodes, and 101 Producer nodes. When the number of
+nodes exceeds the maximum number, the newly added nodes automatically enter the next network
+fragment.
+The CPIT agreement settings: within each network segment, produced by 101 seed nodes in sequence The
+block speed is 15 seconds, which requires 6 nodes to confirm. Each network fragment creates 5760 blocks in
+24 hours.When a new Producer node is added, the seed node is automatically replaced to ensure that the
+total number of Producer is 101.
+## Create block rewards
+In the early days of ecological construction, each block rewarded 4CPIT and generated 2,3040CPIT in 24
+hours.
+101Producer nodes received 40% of the block awards, 1000 main light nodes received 33% of the block
+awards, 3,000 light nodes received 17% of the block awards, and the full node received 9% of the block
+awards.The stable pool gets 1% of the block reward.
+When there are less than 101Producer nodes in the segment, less than 1000 main light nodes, and less than
+3000 light nodes, the unrecognized CPIT enters the stable pool.
+When the CPIT price reaches $1.0, each newly created block reward is increased to 5CPIT to accommodate
+the explosive demand for the exchange's open CPIT deal.Thereafter, whenever the CPIT in the stable pool is
+reduced by 10%, the newly created block reward is increased 1 CPIT.
+In the early days of eco-building, early adopters of the protocol set up to use less ETH to convert to CPIT:
+Initially, users only need ETH worth $0.5 to redeem to 1CPIT. As the number of CPIT tradable quantity, the
+ETH value needed to convert 1CPIT increases from $0.5 to $1.0 (expressed as CPIT price from $0.5-$0.9).
+tradable quantity = total number of users in the CPIT wallet
+When the tradable quantity reaches 10,000,000 CPIT, the exchange rate of 1CPIT reaches the anchored $1.0.
+Early joiners obtained CPIT through the following "two important functions."
+In the simulation run, we found that increasing the number of nodes and encouraging users to hold more
+CPIT will speed up the CPIT price and cause the CPIT to anchor $1.0 as early as possible.Conversely, if the
+CPIT flows back to the stable pool, it will slow down the CPIT price.Therefore, the agreement imposes
+different prices on the two-way exchange channel of the stable pool, encouraging users to use the automatic
+trading system to reduce the CPIT flow back to the stable pool.
