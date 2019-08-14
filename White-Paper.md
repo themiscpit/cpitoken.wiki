@@ -66,3 +66,39 @@ suspension
 * Early builders reward and ecological core green channel32
 * Contact Us
 * ATT
+
+We simply locate the CPIT,Before this white paper:
+
+**CPIT is a stablecoins. **
+But unlike the current stablecoins. of the form of fiat currency mortgages (such as USDT), because they are
+No decentration, the endorsement of bank deposits makes them more like the digital representation of the
+dollar, and the dollar itself is centralized.
+It is also different from a stablecoins (such as dai) in the form of a mortgage digital asset. Although it achieves
+decentralization, the automatic liquidation procedure will damage the interests of the users of the stable
+currency and is forced rather than by their will. CPIT is based on the quantity theory of money, using intelligent central bank algorithm to achieve stable
+price, without manual intervention, but through the intelligent algorithm to achieve the balance between
+supply and demand of CPIT. CPIT will calculate and adjust the credit supply of the CPIT according to the exchange rate change (such as
+the change of CPIT/USD exchange rate) through the protocol algorithm.This monetary policy implementation
+approach is similar to that used by global central banks today. The difference is that CPIT is decentration, strictly enforces protocol algorithms, and does not require human intervention.It is also because of this that
+CPIT can be understood as an algorithmic protocol based on central bank policy. The stable price is composed of three mechanisms: speculator adaptive, storage of multi-asset stable pool, CPIT supply algorithm protocol.
+
+**CPIT is the global currency - The post-dollar era.**
+
+CPIT will abandon the dollar in the future and switch to CPI(consumer consumer price index) or a basket of
+goods.When food and oil use the price of CPIT, CPIT will be widely used as a trading medium, and even really
+start to replace the dollar in trading volume. CPIT will show the world its technology and opportunities: to develop an independent, transparent and
+monetary policy that is more stable than any central bank's monetary policy.What does this mean for the
+future?
+CPIT requires three phases to become a universal currency:
+The CPIT is released based on the sidechain technology. Anchoring the US dollar as a guide, opening the API to the exchange to enter the stable price stage. Determine the exchange rate through the Schelling point mechanism to anchor CPI or a package of goods, and
+detach from anchoring the fiat money . There are three basic functions in any currency: means of exchange, unit of account and store of value.We
+believe that price stability is a stepping stone to the widespread use of money.In this white paper, we will
+introduce CPIT, the first robust, decentration, cryptocurrency that is secured by agreements to ensure price
+stability.Specifically we will discuss the following points: 
+• Application case for stablecoins: A valuable application case that proves that “price-stable
+cryptocurrency will be your best choice”. 
+• CPIT pricing principle: Based on the quantity theory of money, the CPIT protocol uses an intelligent
+central bank algorithm to achieve a stable price. 
+• “The post-dollar era”: What the world economy will look like with CPIT. 
+• Other attempts to stablecoins: Why are other attempts to stablecoins not "stable"?
+
