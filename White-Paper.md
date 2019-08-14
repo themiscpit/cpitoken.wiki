@@ -100,4 +100,11 @@ central bank algorithm to achieve a stable price.
 • “The post-dollar era”: What the world economy will look like with CPIT. 
 • Other attempts to stablecoins: Why are other attempts to stablecoins not "stable"?
 
-
+# CPIT Principle of value stability
+The price stability mechanism used by CPIT is connected to the economic principles on which any central
+bank depends.The most important principle is called the “The quantity theory of money
+1”.
+In this section, we will explain the following: • The quantity theory of money combines long-term price levels with the supply and demand of money. • How the CPIT protocol monitors changes in demand based on changes in exchange rates with linked
+assets. • How CPIT achieves price stability: a detailed description of decentration token stabilization
+agreement and how to “stable”. • How does the CPIT protocol determine the expansion and contraction of token supply based on
+exchange rates. • How these actions enforced by the agreement motivate speculators to use CPIT as a trading medium, even in the short term 
