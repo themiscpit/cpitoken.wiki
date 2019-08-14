@@ -69,8 +69,6 @@ suspension
 
 We simply locate the CPIT,Before this white paper:
 # CPIT is a stablecoins.
-***
-
 But unlike the current stablecoins. of the form of fiat currency mortgages (such as USDT), because they are
 No decentration, the endorsement of bank deposits makes them more like the digital representation of the
 dollar, and the dollar itself is centralized.
@@ -83,8 +81,7 @@ the change of CPIT/USD exchange rate) through the protocol algorithm.This moneta
 approach is similar to that used by global central banks today. The difference is that CPIT is decentration, strictly enforces protocol algorithms, and does not require human intervention.It is also because of this that
 CPIT can be understood as an algorithmic protocol based on central bank policy. The stable price is composed of three mechanisms: speculator adaptive, storage of multi-asset stable pool, CPIT supply algorithm protocol.
 
-**CPIT is the global currency - The post-dollar era.**
-
+# CPIT is the global currency - The post-dollar era.
 CPIT will abandon the dollar in the future and switch to CPI(consumer consumer price index) or a basket of
 goods.When food and oil use the price of CPIT, CPIT will be widely used as a trading medium, and even really
 start to replace the dollar in trading volume. CPIT will show the world its technology and opportunities: to develop an independent, transparent and
