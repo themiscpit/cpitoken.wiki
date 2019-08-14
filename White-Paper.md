@@ -68,9 +68,7 @@ suspension
 * ATT
 
 We simply locate the CPIT,Before this white paper:
-
-**CPIT is a stablecoins. **
-
+# CPIT is a stablecoins.
 ***
 
 But unlike the current stablecoins. of the form of fiat currency mortgages (such as USDT), because they are
