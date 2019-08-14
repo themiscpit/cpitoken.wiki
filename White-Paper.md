@@ -25,3 +25,44 @@ of money, they give the true direction and theoretical cornerstone.This is becau
 them. we decided not to disclose our identity and use the new name in the developer community,Due to the
 suspension 
 
+
+* CPIT Principle of value stability
+* The quantity theory of money
+* CPIT Agreement
+* Determination of the exchange rate of tokens
+* Stable Pool
+* Multiple reverse adjustment
+* Rapid contraction at special moments through the "bond currency" system
+* Supply contraction
+* Repayment of CPITBonds
+* Price response
+* APPLICATION CASE OF STABLE COINS
+* "THE POST-USD ERA"
+* Linked CPI (consumer price index)
+* Linked to CPI (consumer price index) or exchange rate measurement of a package of goods
+* OTHER ATTEMPTS TO STABLE COINS
+* CPIT ECOSYSTEM
+* EARLY ECOLOGICAL CONSTRUCTION
+* PARTIAL TECHNICAL DESCRIPTION
+* Create CPIT Wallet on Side Chain
+* New node initialization
+* Settings for Nodes
+* Merkel Patricia tree
+* Sharing
+* Create block rewards
+* TWO IMPORTANT FUNCTIONS
+* Stable pool for two-way exchange
+* Automatic trading system
+* NODE CONSTRUCTION AND REVENUE
+* Full node
+* Lihgt node
+* Main lihgt node
+* Producer node
+* SPECIAL REWARD
+* Air drop award for agreement expansion
+* Ecological core reward
+* Early entrant offer
+* The margin of early participants will float
+* Early builders reward and ecological core green channel32
+* Contact Us
+* ATT
