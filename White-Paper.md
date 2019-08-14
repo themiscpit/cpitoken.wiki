@@ -71,6 +71,8 @@ We simply locate the CPIT,Before this white paper:
 
 **CPIT is a stablecoins. **
 
+***
+
 But unlike the current stablecoins. of the form of fiat currency mortgages (such as USDT), because they are
 No decentration, the endorsement of bank deposits makes them more like the digital representation of the
 dollar, and the dollar itself is centralized.
@@ -102,4 +104,5 @@ cryptocurrency will be your best choice”.
 central bank algorithm to achieve a stable price. 
 • “The post-dollar era”: What the world economy will look like with CPIT. 
 • Other attempts to stablecoins: Why are other attempts to stablecoins not "stable"?
+
 
