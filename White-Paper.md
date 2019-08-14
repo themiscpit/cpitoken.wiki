@@ -70,6 +70,7 @@ suspension
 We simply locate the CPIT,Before this white paper:
 
 **CPIT is a stablecoins. **
+
 But unlike the current stablecoins. of the form of fiat currency mortgages (such as USDT), because they are
 No decentration, the endorsement of bank deposits makes them more like the digital representation of the
 dollar, and the dollar itself is centralized.
