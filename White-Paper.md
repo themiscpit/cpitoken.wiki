@@ -27,7 +27,7 @@ suspension
 
 
 * [CPIT Principle of value stability](#CPIT-Principle-of-value-stability)
-* The quantity theory of money
+* [The quantity theory of money](#the-quantity-theory-of-money)
 * CPIT Agreement
 * Determination of the exchange rate of tokens
 * Stable Pool
