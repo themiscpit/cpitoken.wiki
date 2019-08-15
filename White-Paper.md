@@ -65,7 +65,7 @@ suspension
   * [The margin of early participants will float](#the-margin-of-early-participants-will-float)
   * [Early builders reward and ecological core green channel](#early-builders-reward-and-ecological-core-green-channel)
 * [Contact information](#contact-information)
-  * [ATT](ATT Early entrant,CPIT exchange price increase data)
+  * [ATT](#att-early-entrantcpit-exchange-price-increase-data)
 
 We simply locate the CPIT,Before this white paper:
 # CPIT is a stablecoins.
