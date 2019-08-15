@@ -41,31 +41,31 @@ suspension
   * [Linked CPI (consumer price index)](#linked-cpi-consumer-price-index)
   * [Linked to CPI (consumer price index) or exchange rate measurement of a package of goods](#linked-to-cpi-consumer-price-index-or-exchange-rate-measurement-of-a-package-of-goods)
 * [OTHER ATTEMPTS TO STABLE COINS](#other-attempts-to-stable-coins)
-* CPIT ECOSYSTEM
-* EARLY ECOLOGICAL CONSTRUCTION
-* PARTIAL TECHNICAL DESCRIPTION
-* Create CPIT Wallet on Side Chain
-* New node initialization
-* Settings for Nodes
-* Merkel Patricia tree
-* Sharing
-* Create block rewards
-* TWO IMPORTANT FUNCTIONS
-* Stable pool for two-way exchange
-* Automatic trading system
-* NODE CONSTRUCTION AND REVENUE
-* Full node
-* Lihgt node
-* Main lihgt node
-* Producer node
-* SPECIAL REWARD
-* Air drop award for agreement expansion
-* Ecological core reward
-* Early entrant offer
-* The margin of early participants will float
-* Early builders reward and ecological core green channel32
-* Contact Us
-* ATT
+* [CPIT ECOSYSTEM](#cpit-ecosystem)
+* [PARTIAL TECHNICAL DESCRIPTION](#partial-technical-description)
+  * [Create CPIT Wallet on Side Chain](#create-cpit-wallet-on-side-chain)
+  * [New node initialization](#new-node-initialization)
+  * [Node discovery](#node-discovery)
+  * [Settings for Nodes](#settings-for-nodes)
+  * [Merkel Patricia](#merkel-patricia)
+  * [Sharing](#Sharing)
+  * [Create block rewards](#create-block-rewards)
+* [TWO IMPORTANT FUNCTIONS](#two-important-functions)
+  * [Stable pool for two-way exchange](#stable-pool-for-two-way-exchange)
+  * [Automatic trading system](#automatic-trading-system)
+* [NODE CONSTRUCTION AND REVENUE](#node-construction-and-revenue)
+  * [Full node](#full-node)
+  * [Light node](#light-node)
+  * [Main light node](#main-light-node)
+  * [Producer node](#producer-node)
+* [SPECIAL REWARD](#special-reward)
+  * [Air drop award for agreement expansion](#air-drop-award-for-agreement-expansion)
+  * [Ecological core reward](#ecological-core-reward)
+  * [Early entrant offers](#early-entrant-offers)
+  * [The margin of early participants will float](#the-margin-of-early-participants-will-float)
+  * [Early builders reward and ecological core green channel](#early-builders-reward-and-ecological-core-green-channel)
+* [Contact information](#contact-information)
+  * [ATT](ATT Early entrant,CPIT exchange price increase data)
 
 We simply locate the CPIT,Before this white paper:
 # CPIT is a stablecoins.
