@@ -27,12 +27,12 @@ suspension
 
 
 * [CPIT Principle of value stability](#CPIT-Principle-of-value-stability)
-1. * [The quantity theory of money](#the-quantity-theory-of-money)
-1. * [CPIT Agreement](#cpit-agreement)
-1. * [Determination of the exchange rate of tokens](#determination-of-the-exchange-rate-of-tokens)
-1. * [Stable Pool](#stable-pool)
-1. * [Multiple reverse adjustment](#multiple-reverse-adjustment)
-1. * [Rapid contraction at special moments through the "bond currency" system](#rapid-contraction-at-special-moments-through-the-bond-currency-system)
+[1. The quantity theory of money](#the-quantity-theory-of-money)
+[1. CPIT Agreement](#cpit-agreement)
+[1. Determination of the exchange rate of tokens](#determination-of-the-exchange-rate-of-tokens)
+[1. Stable Pool](#stable-pool)
+[1. Multiple reverse adjustment](#multiple-reverse-adjustment)
+[1. Rapid contraction at special moments through the "bond currency" system](#rapid-contraction-at-special-moments-through-the-bond-currency-system)
 1. * [Supply contraction](#supply-contraction)
 1. * [Repayment of CPITBonds](#repayment-of-cpitbonds)
 1. * [Price response](#price-response)
