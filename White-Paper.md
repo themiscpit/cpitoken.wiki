@@ -36,11 +36,11 @@ suspension
   * [Supply contraction](#supply-contraction)
   * [Repayment of CPITBonds](#repayment-of-cpitbonds)
   * [Price response](#price-response)
-* APPLICATION CASE OF STABLE COINS
-* "THE POST-USD ERA"
-* Linked CPI (consumer price index)
-* Linked to CPI (consumer price index) or exchange rate measurement of a package of goods
-* OTHER ATTEMPTS TO STABLE COINS
+* [APPLICATION CASE OF STABLE COINS](#application-case-of-stable-coins)
+* ["THE POST-USD ERA"](#the-post-usd-era)
+  * [Linked CPI (consumer price index)](#linked-cpi-consumer-price-index)
+  * [Linked to CPI (consumer price index) or exchange rate measurement of a package of goods](#linked-to-cpi-consumer-price-index-or-exchange-rate-measurement-of-a-package-of-goods)
+* [OTHER ATTEMPTS TO STABLE COINS](#other-attempts-to-stable-coins)
 * CPIT ECOSYSTEM
 * EARLY ECOLOGICAL CONSTRUCTION
 * PARTIAL TECHNICAL DESCRIPTION
